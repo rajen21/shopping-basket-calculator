@@ -3,11 +3,17 @@ A TypeScript implementation of a shopping basket price calculator with promotion
 
 Product Pricing
 
-Product         Base price            Promotional Offer
-Apple           35p                   None
-Banana          20p                   None  
-Melon           50p                   Buy One Get One Free
-Lime            15p                   Three for the Price of Two
+Product / Base price / Promotional Offer
+
+Apple / 35p / None
+
+Banana / 20p / None  
+
+Melon / 50p / Buy One Get One Free
+
+Lime / 15p / Three for the Price of Two
+
+
 
 Setup
 Install dependencies
